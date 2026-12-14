@@ -52,15 +52,11 @@ I work with **Python, SQL and Excel** to process, analyse and visualise financia
 
 Independent financial and strategic analysis of Erste Group's acquisition of a controlling stake in Santander Bank Polska, examining the transaction from the perspectives of both banking institutions.
 
-The project integrates real-world macroeconomic, banking-sector and complex corporate financial datasets from Eurostat, ECB, NBP, Santander Group and Erste Group. Data processing involves multi-sheet Excel workbooks, heterogeneous reporting structures, data standardisation, currency conversion and calculation of derived financial indicators.
+The project integrates complex macroeconomic, banking-sector and corporate financial datasets, involving data standardisation, currency conversion, a relational **MySQL database with six tables**, Python–SQL integration, CTEs, JOINs and window functions.
 
-The technical implementation includes a relational **MySQL database with six tables**, Python–SQL integration using SQLAlchemy, analytical queries involving CTEs, JOINs and window functions, financial time-series normalisation and calculation of absolute and percentage changes.
+The research examines seven European economies, banking-sector profitability, operational scale and capital reallocation strategies, demonstrating how an asset's strategic value depends on its financial performance, portfolio position and capital allocation strategy.
 
-The research examines seven European economies, banking-sector profitability (ROA and ROE), operational scale, geographical positioning and capital reallocation strategies.
-
-**Key conclusion:** the strategic value of an asset depends not only on its individual financial performance, but also on its relative position within a company's geographical structure, business portfolio and capital allocation strategy. Consequently, the acquisition and divestment of the same asset can represent two economically rational strategic decisions.
-
-**Key skills:** Python · pandas · SQL · MySQL · SQLAlchemy · Data Processing & Integration · Financial Analysis · Business Analytics
+**Key skills:** Python · pandas · SQL · MySQL · SQLAlchemy · Financial Analysis · Business Analytics
 
 🌐 **[Explore the Interactive Analytical Report](https://vanitskiy18.github.io/santander-erste-strategic-analysis/)**
 
